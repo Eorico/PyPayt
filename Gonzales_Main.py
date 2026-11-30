@@ -1,5 +1,3 @@
-import utils.transport
-import utils.session
 from PyQt5 import QtWidgets
 from Gonzales_UI_Code import Ui_MainWindow   
 from PyQt5.QtGui import QIcon
