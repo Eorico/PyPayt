@@ -2,6 +2,7 @@ from PyQt5 import QtWidgets
 from Gonzales_UI_Code import Ui_MainWindow   
 from PyQt5.QtGui import QIcon
 from Gonzales_Logic_Code import *
+from Gonzales_GameFlow import GameFlowController
 import sys
 
 # LSP: this is the main class. dito na naglalaro ang mga objects na instance ng GameManager
@@ -55,7 +56,10 @@ class MAIN(QtWidgets.QMainWindow):
             
         self.ui.Le1_2.focusInEvent = lambda event: self.Player1Trigger(event, player_1, player_2)
         self.ui.Le1_3.focusInEvent = lambda event: self.Player2Trigger(event, player_1, player_2)
-            
+
+        # pixel UI: title -> fighter select -> stage -> arena (added on top of the managers above)
+        self.flow = GameFlowController(self, self.ui, solo, player_1, player_2)
+
     def ClickTimerTrigger(self, source, player_1, player_2):
         if self.ui.PVPRB.isChecked:
             if source == self.ui.Le1_2:
