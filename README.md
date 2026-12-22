@@ -5,7 +5,7 @@
 <p align="center"><b>The Mastering Math Problem: a retro pixel fighting game where math is your weapon.</b></p>
 
 Py-Payt is a PyQt5 desktop game. Solve math problems to land hits, fight a CPU rival or a friend,
-and unleash your fighter's unique skill. It began in 2023 as my first Python program, built to
+and unleash your fighter's unique skill. It began in 2024 as my first Python program, built to
 learn the fundamentals of **OOP** and the **SOLID** principles. It has since been rebuilt with a
 pixel-art UI, characters, an arena and chiptune sound, while keeping the original game logic.
 
@@ -68,7 +68,7 @@ python Gonzales_Main.py
 
 | File | Responsibility |
 | --- | --- |
-| `Gonzales_Logic_Code.py` | Original game logic: questions, scoring, timers, game states (2023) |
+| `Gonzales_Logic_Code.py` | Original game logic: questions, scoring, timers, game states (2024) |
 | `Gonzales_Main.py` | Entry point: creates the window and the solo / player 1 / player 2 game managers |
 | `Gonzales_UI_Code.py` | Pixel UI layout; keeps every widget name the logic uses |
 | `Gonzales_GameFlow.py` | Screen flow, mode bridge, skill system and battle sound cues |
@@ -117,7 +117,7 @@ python tools/build_sounds.py       # SFX, music and voices (needs numpy; voices 
 ```
 
 <details>
-<summary>The original 2023 version</summary>
+<summary>The original 2024 version</summary>
 
 ![Original version 1](public/assets/py1.png)
 ![Original version 2](public/assets/py2.png)
