@@ -481,7 +481,7 @@ class Ui_MainWindow(object):
         layout.addLayout(menu)
         layout.setAlignment(menu, Qt.AlignHCenter)
         layout.addStretch(2)
-        self.label_4 = pixel_label("PY-PAYT © 2023 GONZALES • OOP + SOLID EDITION", 10, Palette.TEXT, Qt.AlignCenter)
+        self.label_4 = pixel_label("PY-PAYT © 2024 GONZALES • OOP + SOLID EDITION", 10, Palette.TEXT, Qt.AlignCenter)
         layout.addWidget(self.label_4)
 
     # ------------------------------------------------------------------
